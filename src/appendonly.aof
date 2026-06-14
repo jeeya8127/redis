@@ -1,0 +1,14 @@
+SET channel youtube
+SET database jeeyadb
+SET session secret_key 10
+SET session2 10
+SET name jeeya
+SET name khushi
+SET jeeya 10
+SET name mishra 10
+SET namee mid 10
+SET name jeeya
+DEL name
+SET name jeeya 12
+SET naem khushu
+DEL naem
